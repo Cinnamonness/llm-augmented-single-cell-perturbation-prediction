@@ -1,0 +1,10 @@
+perturbation_id,target_genes,description,protein_sequence,notes
+Alvespimycin,HSP90AA1;HSP90AB1,HSP90 inhibitor targeting HSP90 chaperone machinery,,manual curation
+Belinostat,HDAC1;HDAC2;HDAC3;HDAC6,Pan-HDAC inhibitor affecting histone deacetylase activity,,manual curation
+Dacinostat,HDAC1;HDAC2;HDAC3;HDAC6;HDAC8,Hydroxamate HDAC inhibitor targeting class I and II HDACs,,manual curation
+Flavopiridol,CDK9;CDK1;CDK2;CDK4,Broad cyclin-dependent kinase inhibitor with strong CDK9 activity,,manual curation
+Givinostat,HDAC1;HDAC2;HDAC3;HDAC6,Pan-HDAC inhibitor modulating chromatin acetylation programs,,manual curation
+Hesperadin,AURKB,Aurora kinase inhibitor with primary activity against AURKB,,manual curation
+Quisinostat,HDAC1;HDAC2;HDAC4;HDAC10,Potent pan-HDAC inhibitor with broad epigenetic activity,,manual curation
+TAK901,AURKA;AURKB,Aurora kinase inhibitor targeting mitotic kinases AURKA and AURKB,,manual curation
+Tanespimycin,HSP90AA1;HSP90AB1,HSP90 inhibitor disrupting heat shock protein 90 function,,manual curation

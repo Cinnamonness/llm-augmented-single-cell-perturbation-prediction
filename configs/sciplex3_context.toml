@@ -1,0 +1,49 @@
+[dataset]
+raw_path = "data/raw/sciplex3.h5ad"
+subset_path = "data/processed/sciplex3_context_subset.h5ad"
+download_url = "https://zenodo.org/records/14607156/files/sciplex3.h5ad.gz?download=1"
+cell_lines = ["A549", "K562", "MCF7"]
+selected_perturbations = ["Alvespimycin", "Belinostat", "Dacinostat", "Flavopiridol", "Givinostat", "Hesperadin", "Quisinostat", "TAK901", "Tanespimycin"]
+top_n_perturbations = 9
+min_cells_per_group = 20
+cell_line_col = "cell_line"
+perturbation_col = "perturbation1"
+dose_col = "dose_value"
+sample_col = ""
+control_values = ["control", "Control", "vehicle", "Vehicle", "DMSO", "dmso", "untreated", "Untreated"]
+
+[preprocessing]
+normalize_total = false
+target_sum = 10000.0
+log1p = false
+n_hvg = 1000
+layer = ""
+
+[metadata]
+path = "data/metadata/sciplex3_context_metadata.csv"
+target_gene_col = "target_genes"
+description_col = "description"
+sequence_col = "protein_sequence"
+
+[embeddings]
+cache_dir = "artifacts/embeddings/sciplex3_context"
+gene_embedding_path = "/home/cinnamonness/state_gene_embeddings.pt"
+hf_text_model = "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext"
+esm_model = "facebook/esm2_t6_8M_UR50D"
+openai_model = "text-embedding-3-small"
+batch_size = 8
+
+[experiment]
+output_dir = "results/runs/sciplex3_context"
+random_seed = 42
+split_strategy = "perturbation"
+test_fraction = 0.22
+val_fraction = 0.11
+latent_dim = 64
+pca_components = 32
+mlp_hidden_dims = [128, 64]
+autoencoder_hidden_dims = [256, 128]
+epochs = 100
+learning_rate = 0.001
+weight_decay = 1e-5
+batch_size = 32
